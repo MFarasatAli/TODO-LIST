@@ -1,0 +1,157 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: rgb(0, 0, 0);
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+body {
+  background-color: rgb(148, 148, 148);
+}
+
+#main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+#todoMain {
+  background-color: rgb(158, 158, 158);
+  height: 80%;
+  width: 30%;
+  gap: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 15px;
+  padding-top: 20px;
+  border: 2px solid rgb(98, 97, 97);
+}
+
+#headingSection {
+  color: rgb(22, 89, 148);
+}
+
+#addSection {
+  display: flex;
+  gap: 10px;
+  width: 90%;
+  justify-content: center;
+}
+
+#addSection > input {
+  width: 70%;
+  color: rgb(0, 0, 0);
+  padding: 10px;
+  background: rgb(158, 158, 158);
+  border: 1px solid rgb(75, 75, 75);
+  border-radius: 5px;
+  /* border: none; */
+}
+button {
+  color: white;
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+}
+#clearTodos {
+  background-color: rgb(255, 52, 52);
+}
+#addBtn {
+  background-color: rgb(16, 198, 16);
+}
+.delBtn {
+  background-color: rgb(255, 52, 52);
+}
+.editBtn {
+  background-color: rgb(16, 198, 16);
+}
+button > i {
+  color: #ffffff;
+}
+
+#listSection {
+  width: 90%;
+  flex: 1;
+  overflow-y: auto;
+  padding: 10px 5px;
+}
+
+#todolist {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  list-style: none;
+}
+
+#todolist > li {
+  width: 100%;
+  padding: 14px 16px;
+  background: rgb(158, 158, 158);
+  border: 1px solid rgb(75, 75, 75);
+  border-radius: 12px;
+}
+
+#todolist > li > div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+}
+
+#todolist li span {
+  flex: 1;
+  font-size: 16px;
+  color: rgb(0, 0, 0);
+}
+
+button {
+  padding: 7px 12px;
+  border: none;
+  cursor: pointer;
+}
+
+#addSection > button {
+  padding: 7px 14px;
+}
+.done {
+  text-decoration: line-through;
+}
+
+@media screen and (max-width: 1024px) {
+  #todoMain {
+    width: 50%;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  #todoMain {
+    width: 70%;
+    height: 85%;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  #todoMain {
+    width: 100%;
+    height: 100%;
+    padding-top: 15px;
+    border-radius: 0;
+  }
+  #addSection > input {
+    width: 75%;
+    min-width: 0;
+    padding: 9px;
+    font-size: 14px;
+  }
+  #addSection > button {
+    padding: 7px 10px;
+    font-size: 13px;
+  }
+}

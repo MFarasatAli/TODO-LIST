@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link href="./bootstrap.css" rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="main">
+      <div id="todoMain">
+        <div id="headingSection">
+          <h1>Todo List</h1>
+        </div>
+
+        <div id="addSection">
+          <input type="text" id="dataInput" class="form-control" />
+          <button
+            id="addBtn"
+            onclick="addTodo()"
+            class="btn-solid theme-success"
+          >
+            add
+          </button>
+          <button
+            class="btn-solid theme-danger"
+            id="clearTodos"
+            onclick="clearTodo()"
+          >
+             clearAll
+          </button>
+        </div>
+
+        <div id="subHeadingSection">
+          <h3>Task List</h3>
+        </div>
+
+        <div id="listSection">
+          <ol id="todolist"></ol>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
